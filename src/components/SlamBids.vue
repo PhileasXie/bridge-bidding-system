@@ -324,8 +324,9 @@ const kingAskingResponses = ref([
 const exclusionKeyCardResponses = ref([
   { level: '第1级', description: '0或0.5个关键张。' },
   { level: '第2级', description: '1个关键张。' },
-  { level: '第3级', description: '2个关键张。' },
-  { level: '第4级', description: '2.5个关键张。' },
+  { level: '第3级', description: '1.5个关键张。' },
+  { level: '第4级', description: '2个关键张。' },
+  { level: '第5级', description: '2.5个关键张。' },
   { level: '大满贯', description: '3个以上关键张。' }
 ])
 
