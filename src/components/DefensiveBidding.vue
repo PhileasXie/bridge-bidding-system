@@ -4,7 +4,7 @@
 
         <!-- 一、防守叫牌要点 -->
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">一、防守叫牌要点：</h3>
+            <h2 class="bridge-title" id="section-1">一、防守叫牌要点</h2>
             <div class="text-sm text-left space-y-2 mb-6">
                 <p><strong>1、敌方开叫，我方争叫：</strong></p>
                 <div class="ml-4 space-y-1">
@@ -29,7 +29,7 @@
 
         <!-- 二、对精确1C开叫的争叫及应叫 -->
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">二、对精确1♣️开叫的争叫及应叫：</h3>
+            <h2 class="bridge-title" id="section-2">二、对精确1♣️开叫的争叫及应叫</h2>
 
             <!-- 基本争叫 -->
             <div class="mb-6">
@@ -224,7 +224,7 @@
 
         <!-- 三、对自然1阶花色的争叫及应叫 -->
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">三、对自然1阶花色的争叫及应叫：</h3>
+            <h2 class="bridge-title" id="section-3">三、对自然1阶花色的争叫及应叫</h2>
 
             <!-- 对自然1C/1D的争叫 -->
             <div class="mb-6">
@@ -594,7 +594,7 @@
 
             <!-- 五、敌方无将开叫后的争叫及应叫 -->
             <div class="mb-8">
-                <h3 class="text-xl font-bold mb-4 text-bridge-blue">五、敌方无将开叫后的争叫及应叫：</h3>
+                <h2 class="bridge-title" id="section-5">五、敌方无将开叫后的争叫及应叫</h2>
 
                 <!-- 对1NT的争叫 -->
                 <div class="mb-6">
@@ -737,7 +737,7 @@
 
             <!-- 六、对敌方2C开叫的争叫 -->
             <div class="mb-8">
-                <h3 class="text-xl font-bold mb-4 text-bridge-blue">六、对敌方2♣️开叫的争叫：</h3>
+                <h2 class="bridge-title" id="section-6">六、对敌方2♣️开叫的争叫</h2>
 
                 <!-- 对精确2C的争叫 -->
                 <div class="mb-6">
@@ -788,7 +788,7 @@
 
             <!-- 七、对敌方精确2D开叫的争叫 -->
             <div class="mb-8">
-                <h3 class="text-xl font-bold mb-4 text-bridge-blue">七、对敌方精确2♦️开叫的争叫：</h3>
+                <h2 class="bridge-title" id="section-7">七、对敌方精确2♦️开叫的争叫</h2>
 
                 <div class="mb-6">
                     <h4 class="text-lg font-semibold mb-3 text-bridge-green">（精确2♦️）— ？（敌方2♦️=11—14点，4-4-1-4或4-4-0-5牌型）
@@ -815,7 +815,7 @@
 
             <!-- 八、对敌方2阶阻击叫的争叫及莱本索尔约定叫 -->
             <div class="mb-8">
-                <h3 class="text-xl font-bold mb-4 text-bridge-blue">八、对敌方2阶阻击叫的争叫及莱本索尔约定叫：</h3>
+                <h2 class="bridge-title" id="section-8">八、对敌方2阶阻击叫的争叫及莱本索尔约定叫</h2>
 
                 <!-- 对敌方2阶阻击叫的争叫 -->
                 <div class="mb-6">
@@ -1034,7 +1034,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">九、平衡位置的争叫</h3>
+            <h2 class="bridge-title" id="section-9">九、平衡位置的争叫</h2>
             <!-- （1C）— / —（/）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（1♣️）— / —（/）— ？</h4>
@@ -1424,7 +1424,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">十、对3NT开叫的防守叫牌</h3>
+            <h2 class="bridge-title" id="section-10">十、对3NT开叫的防守叫牌</h2>
             <!-- （3NT）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（3NT）— ？</h4>                
@@ -1451,7 +1451,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">十一、对那米亚茨4♣️/4♦️开叫的防守叫牌</h3>
+            <h2 class="bridge-title" id="section-11">十一、对那米亚茨4♣️/4♦️开叫的防守叫牌</h2>
             <!-- （4C/4D）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（4♣️/4♦️）— ？</h4>                
@@ -1478,7 +1478,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">十二、对自然4♣️/4♦️开叫的防守叫牌</h3>
+            <h2 class="bridge-title" id="section-12">十二、对自然4♣️/4♦️开叫的防守叫牌</h2>
             <!-- （4C/4D）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（4♣️/4♦️）— ？</h4>                
@@ -1505,7 +1505,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">十三、对4H/4S开叫的防守叫牌</h3>
+            <h2 class="bridge-title" id="section-13">十三、对4♥️/4♠️开叫的防守叫牌</h2>
             <!-- （4H/4S）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（4♥️/4♠️）— ？</h4>                
@@ -1532,7 +1532,7 @@
         </div>
 
         <div class="mb-8">
-            <h3 class="text-xl font-bold mb-4 text-bridge-blue">十二、对自然5♣️/5♦️开叫的防守叫牌</h3>
+            <h2 class="bridge-title" id="section-14">十四、对自然5♣️/5♦️开叫的防守叫牌</h2>
             <!-- （5C/5D）—  ？ -->
             <div class="mb-6">
                 <h4 class="text-lg font-semibold mb-3 text-bridge-green">（5♣️/5♦️）— ？</h4>                

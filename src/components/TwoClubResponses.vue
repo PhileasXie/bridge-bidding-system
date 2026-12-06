@@ -12,7 +12,7 @@
 
     <!-- 一、2C开叫的应叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">一、2♣️开叫的应叫</h3>
+      <h3 class="bridge-subtitle" id="section-1">一、2♣️开叫的应叫</h3>
       <h4 class="bridge-subtitle">2♣️—? 应叫表</h4>
       <el-table :data="twoClubResponses" style="width: 100%" border>
         <el-table-column prop="bid" label="应叫" width="120">
@@ -35,7 +35,7 @@
 
     <!-- 二、2C在2D应叫后 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">二、2♣️在2♦️应叫后</h3>
+      <h3 class="bridge-subtitle" id="section-2">二、2♣️在2♦️应叫后</h3>
       <h4 class="bridge-subtitle">2♣️—2♦️（2♦️ = 0—7点，示弱叫）后开叫方的再叫</h4>
       <el-table :data="twoClubTwoDiamondResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -234,7 +234,7 @@
 
     <!-- 三、2C在2NT应叫后 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">三、2♣️在2NT应叫后</h3>
+      <h3 class="bridge-subtitle" id="section-3">三、2♣️在2NT应叫后</h3>
       <h4 class="bridge-subtitle">2♣️—2NT（2NT=8点以上，均型牌）后开叫方的再叫</h4>
       <el-table :data="twoClubTwoNTResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -301,7 +301,7 @@
 
     <!-- 四、2C在花色应叫后 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">四、2♣️在花色应叫后</h3>
+      <h3 class="bridge-subtitle" id="section-4">四、2♣️在花色应叫后</h3>
       <h4 class="bridge-subtitle">2♣️—2♥️（2♥️=8点以上，5张以上♥️）后开叫方的再叫</h4>
       <el-table :data="twoClubTwoHeartResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -390,7 +390,7 @@
 
     <!-- 五、2C被干扰后的叫牌 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">五、2♣️被干扰后的叫牌</h3>
+      <h3 class="bridge-subtitle" id="section-5">五、2♣️被干扰后的叫牌</h3>
       <h4 class="bridge-subtitle">1、2♣️在敌方加倍后的应叫：2♣️—(×)—?（敌方×＝5－5双高花）</h4>
       <el-table :data="twoClubDoubledResponses" style="width: 100%" border>
         <el-table-column prop="bid" label="应叫" width="120">

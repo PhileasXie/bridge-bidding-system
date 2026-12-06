@@ -3,7 +3,7 @@
     <h2 class="bridge-title">第一章 1♣️开叫及以后的应叫</h2>
     <!-- 一、1C开叫的应叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">一、1C开叫的应叫</h2>
+      <h2 class="bridge-title" id="section-1">一、1C开叫的应叫</h2>
     </div>
     <!-- 1C应叫主表格 -->
     <div class="mb-8">
@@ -41,7 +41,7 @@
 
     <!-- 二、1C在一盖一应叫后 -->
     <div class="mb-8">
-      <h2 class="bridge-title">二、1♣️在一盖一应叫后</h2>
+      <h2 class="bridge-title" id="section-2">二、1♣️在一盖一应叫后</h2>
     </div>
     <!-- 1C—1D后开叫方的再叫（主表格） -->
     <div class="mb-8">
@@ -359,7 +359,7 @@
 
     <!-- 三、双路重询斯台曼 -->
     <div class="mb-8">
-      <h2 class="bridge-title">三、双路重询斯台曼</h2>
+      <h2 class="bridge-title" id="section-3">三、双路重询斯台曼</h2>
     </div>
     <!-- 1C—1D—1NT后应叫方的再叫（主表格） -->
     <div class="mb-8">
@@ -567,9 +567,9 @@
     </div>
 
 
-    <!-- 三、新低花逼局 -->
+    <!-- 四、新低花逼局 -->
     <div class="mb-8">
-      <h2 class="bridge-title">四、新低花逼局</h2>
+      <h2 class="bridge-title" id="section-4">四、新低花逼局</h2>
     </div>
     <!-- 新低花逼局体系 1C—1H—2C—2D—? -->
     <div class="mb-8">
@@ -619,7 +619,7 @@
 
     <!-- 五、1C—1NT后开叫方的再叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">五、1♣️—1NT应叫后</h2>
+      <h2 class="bridge-title" id="section-5">五、1♣️—1NT应叫后</h2>
     </div>
     <!-- 1C—1NT后开叫方的再叫体系 -->
     <div class="mb-8">
@@ -646,7 +646,7 @@
 
     <!-- 六、低花反加叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">六、低花反加叫</h2>
+      <h2 class="bridge-title" id="section-6">六、低花反加叫</h2>
     </div>
     <!-- 1C—2C后开叫方的再叫体系 -->
     <div class="mb-8">
@@ -765,7 +765,7 @@
 
     <!-- 七、应叫人跳叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">七、应叫人跳叫</h2>
+      <h2 class="bridge-title" id="section-7">七、应叫人跳叫</h2>
     </div>
     <!-- 1C—2D后开叫方的再叫体系 -->
     <div class="mb-8">
@@ -1022,7 +1022,7 @@
 
     <!-- 开叫人逆叫体系 -->
     <div class="mb-8">
-      <h2 class="bridge-title">八、开叫人逆叫体系</h2>
+      <h2 class="bridge-title" id="section-8">八、开叫人逆叫体系</h2>
     </div>
 
     <!-- 1C—1H—2D后应叫方的再叫 -->
@@ -1210,7 +1210,7 @@
 
     <!-- 开叫人跳叫体系 -->
     <div class="mb-8">
-      <h2 class="bridge-title">九、开叫人跳叫体系</h2>
+      <h2 class="bridge-title" id="section-9">九、开叫人跳叫体系</h2>
     </div>
 
     <!-- 1C—1D—2H后应叫方的再叫 -->
@@ -1570,7 +1570,7 @@
 
     <!-- 敌方干扰后的叫牌体系 -->
     <div class="mb-8">
-      <h2 class="bridge-title">十、1♣️在敌方干扰后的叫牌</h2>
+      <h2 class="bridge-title" id="section-10">十、1♣️在敌方干扰后的叫牌</h2>
     </div>
 
     <!-- 1C被敌方加倍 -->

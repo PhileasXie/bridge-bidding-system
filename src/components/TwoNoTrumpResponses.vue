@@ -12,7 +12,7 @@
 
     <!-- 一、2NT开叫的应叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">一、2NT开叫的应叫</h3>
+      <h3 class="bridge-subtitle" id="section-1">一、2NT开叫的应叫</h3>
       <h4 class="bridge-subtitle">2NT—? 应叫表</h4>
       <el-table :data="twoNTResponses" style="width: 100%" border>
         <el-table-column prop="bid" label="应叫" width="120">
@@ -35,7 +35,7 @@
 
     <!-- 二、2NT开叫后的傀儡斯台曼约定叫、雅各比转移叫、低花斯台曼约定叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">二、2NT开叫后的傀儡斯台曼约定叫、雅各比转移叫、低花斯台曼约定叫</h3>
+      <h3 class="bridge-subtitle" id="section-2">二、2NT开叫后的傀儡斯台曼约定叫、雅各比转移叫、低花斯台曼约定叫</h3>
       <h4 class="bridge-subtitle">2NT—3♣️（3♣️=傀儡斯台曼）后开叫方的再叫</h4>
       <el-table :data="twoNTThreeClubResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -542,7 +542,7 @@
 
     <!-- 三、2NT在敌方干扰后的应叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">三、2NT在敌方干扰后的应叫</h3>
+      <h3 class="bridge-subtitle" id="section-3">三、2NT在敌方干扰后的应叫</h3>
       
       <!-- 2NT-(3C)-? -->
       <h4 class="bridge-subtitle">2NT—(3♣️)—? 敌方3♣️干扰后的应叫</h4>
