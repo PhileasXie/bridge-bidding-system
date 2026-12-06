@@ -12,7 +12,7 @@
 
     <!-- 1NT应叫主表格 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">一、1NT开叫的应叫</h3>
+      <h3 class="bridge-subtitle" id="section-1">一、1NT开叫的应叫</h3>
       <h4 class="bridge-subtitle">1NT—? 应叫表</h4>
       <el-table :data="oneNTResponsesFull" style="width: 100%" border>
         <el-table-column prop="bid" label="应叫" width="120">
@@ -35,7 +35,7 @@
 
     <!-- 二、1NT开叫后斯台曼约定叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">二、1NT开叫后斯台曼约定叫</h3>
+      <h3 class="bridge-subtitle" id="section-2">二、1NT开叫后斯台曼约定叫</h3>
       <h4 class="bridge-subtitle">1NT—2♣️后开叫方的再叫</h4>
       <el-table :data="oneNTTwoClubResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -256,7 +256,7 @@
 
     <!-- 三、1NT开叫后斯莫伦约定叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">三、1NT开叫后斯莫伦约定叫</h3>
+      <h3 class="bridge-subtitle" id="section-3">三、1NT开叫后斯莫伦约定叫</h3>
       <h4 class="bridge-subtitle">1NT—2♣️-2♦️-3♥️（10点以上，4张♥️＋5张♠️，斯莫伦约定叫）后开叫方的再叫</h4>
       <el-table :data="oneNTTwoClubTwoDiamondThreeHeartRebid" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -346,7 +346,7 @@
     <!-- 四、1NT开叫后雅各比转移叫 -->
     <!-- 1NT—2♦️后开叫方的再叫 -->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">四、1NT开叫后雅各比转移叫</h3>
+      <h3 class="bridge-subtitle" id="section-4">四、1NT开叫后雅各比转移叫</h3>
       <h4 class="bridge-subtitle">1NT—2♦️（雅各比转移叫，5张以上♥️）后开叫方的再叫</h4>
       <el-table :data="oneNTTwoDiamondResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -547,7 +547,7 @@
     <!-- 1NT—2S（2S=低花转移叫，要求同伴叫3C）后开叫方的再叫 -->
     <!-- 1NT—2S—3C-->
     <div class="mb-8">
-      <h3 class="bridge-subtitle">五、1NT开叫后低花转移叫</h3>
+      <h3 class="bridge-subtitle" id="section-5">五、1NT开叫后低花转移叫</h3>
       <h4 class="bridge-subtitle">1NT—2♠️（低花转移叫，要求同伴叫3♣️）—3♣️后应叫方的再叫</h4>
       <el-table :data="oneNTTwoSpadeRebid" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -615,7 +615,7 @@
     <!-- 六、1NT开叫后跳叫3阶高花 -->
     <!-- 1NT — 3H（3H=10点以上，5－4双低花的5 4 3 1牌型，所叫H为单张，逼局）后开叫方的再叫 -->    
     <div class="mb-8">
-      <h3 class="bridge-subtitle">六、1NT开叫后跳叫3阶高花</h3>
+      <h3 class="bridge-subtitle" id="section-6">六、1NT开叫后跳叫3阶高花</h3>
       <h4 class="bridge-subtitle">1NT—3♥️（10点以上，5－4双低花的5 4 3 1牌型，所叫♥️为单张，逼局）后开叫方的再叫</h4>
       <el-table :data="oneNTThreeHeartResponses" style="width: 100%" border>
         <el-table-column prop="rebid" label="再叫" width="120">
@@ -661,7 +661,7 @@
     <!-- 七、1NT开叫被干扰后的叫牌 -->
     <!-- 1、1NT在敌方加倍后的应叫 -->    
     <div class="mb-8">
-      <h3 class="bridge-subtitle">七、1NT开叫被干扰后的叫牌</h3>
+      <h3 class="bridge-subtitle" id="section-7">七、1NT开叫被干扰后的叫牌</h3>
       <h4 class="bridge-subtitle">1、1NT在敌方加倍后的应叫</h4>
       <el-table :data="oneNTDoubledResponses" style="width: 100%" border>
         <el-table-column prop="bid" label="应叫" width="120">

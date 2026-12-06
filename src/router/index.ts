@@ -17,6 +17,16 @@ import PartnerRotation from '../components/PartnerRotation.vue'
 
 const router = createRouter({
   history: createWebHistory(),
+  scrollBehavior(to, _from, savedPosition) {
+    if (to.hash) {
+      return {
+        el: to.hash,
+        behavior: 'smooth',
+        top: 80
+      }
+    }
+    return savedPosition || { top: 0 }
+  },
   routes: [
     {
       path: '/',

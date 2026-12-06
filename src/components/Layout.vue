@@ -21,13 +21,13 @@
               <span>应叫体系</span>
             </template>
             <el-menu-item index="2-1" @click="$router.push('/club-responses')">1♣️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-2" @click="$router.push('/diamond-responses')">1♦️开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-2" @click="$router.push('/diamond-responses')">1♦开叫后的应叫</el-menu-item>
             <el-menu-item index="2-3" @click="$router.push('/heart-responses')">1♥️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-3" @click="$router.push('/spade-responses')">1♠️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-4" @click="$router.push('/notrump-responses')">1NT开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-5" @click="$router.push('/two-club-responses')">2♣️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-6" @click="$router.push('/two-notrump-responses')">2NT开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-7" @click="$router.push('/preemptive-opening-bid')">阻击性开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-4" @click="$router.push('/spade-responses')">1♠️开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-5" @click="$router.push('/notrump-responses')">1NT开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-6" @click="$router.push('/two-club-responses')">2♣️开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-7" @click="$router.push('/two-notrump-responses')">2NT开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-8" @click="$router.push('/preemptive-opening-bid')">阻击性开叫后的应叫</el-menu-item>
           </el-sub-menu>
           <el-menu-item index="2-2" @click="$router.push('/slam-bids')">
             <el-icon><Reading /></el-icon>
@@ -45,8 +45,9 @@
       </el-aside>
 
       <!-- 主要内容区 -->
-      <el-main class="bg-gray-50">
+      <el-main class="bg-gray-50 main-content">
         <router-view></router-view>
+        <TableOfContents />
       </el-main>
     </el-container>
   </el-container>
@@ -54,6 +55,7 @@
 
 <script setup lang="ts">
 import { Document, ChatDotRound, Tickets } from '@element-plus/icons-vue'
+import TableOfContents from './TableOfContents.vue'
 </script>
 
 <style scoped>
@@ -83,20 +85,25 @@ import { Document, ChatDotRound, Tickets } from '@element-plus/icons-vue'
   color: #f6ad55;
 }
 
+/* 主内容区域样式 */
+.main-content {
+  padding: 20px 300px 20px 20px;
+}
+
 /* 移动端适配 */
 @media (max-width: 768px) {
   .el-header {
     padding: 0 10px;
   }
-  
+
   .el-header h1 {
     font-size: 1.2rem;
   }
-  
+
   :deep(.el-menu--horizontal) {
     display: none; /* 隐藏水平菜单 */
   }
-  
+
   .el-aside {
     width: 100% !important;
     position: fixed;
@@ -107,18 +114,22 @@ import { Document, ChatDotRound, Tickets } from '@element-plus/icons-vue'
     border-top: 1px solid #e5e7eb;
     border-right: none;
   }
-  
+
   :deep(.el-menu) {
     flex-direction: row;
     overflow-x: auto;
     white-space: nowrap;
   }
-  
+
   :deep(.el-sub-menu__title),
   :deep(.el-menu-item) {
     padding: 0 12px;
   }
-  
+
+  .main-content {
+    padding: 20px; /* 移动端移除右侧padding */
+  }
+
   .el-main {
     padding-bottom: 60px; /* 给底部菜单留空间 */
   }

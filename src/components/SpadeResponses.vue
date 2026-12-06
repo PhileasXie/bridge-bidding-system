@@ -12,7 +12,7 @@
 
     <!-- 一、1S开叫的应叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">一、1♠️开叫的应叫</h2>
+      <h2 class="bridge-title" id="section-1">一、1♠️开叫的应叫</h2>
     </div>
     
     <!-- 1S应叫主表格 -->
@@ -82,7 +82,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">二、1♠️在1NT应叫后</h2>
+      <h2 class="bridge-title" id="section-2">二、1♠️在1NT应叫后</h2>
     </div>
     <!-- 1S-1NT后开叫方的再叫数据 -->
     <div class="mb-8">
@@ -217,7 +217,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">三、1♠️在二盖一应叫后</h2>
+      <h2 class="bridge-title" id="section-3">三、1♠️在二盖一应叫后</h2>
     </div>
     <!-- 1S-2C后的开叫方再叫 -->
     <div class="mb-8">
@@ -748,7 +748,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">四、1♠️开叫后支持♠️的应叫</h2>
+      <h2 class="bridge-title" id="section-4">四、1♠️开叫后支持♠️的应叫</h2>
     </div>
 
     <!-- 1S-2S后的开叫方再叫 -->
@@ -1016,7 +1016,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">五、开叫人跳叫</h2>
+      <h2 class="bridge-title" id="section-5">五、开叫人跳叫</h2>
     </div>
 
     <!-- 1S-1NT-3C后的应叫方再叫 -->
@@ -1108,7 +1108,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">六、1♠️被敌方干扰叫后的应叫</h2>
+      <h2 class="bridge-title" id="section-6">六、1♠️被敌方干扰叫后的应叫</h2>
     </div>
 
     <!-- 1、1S被敌方加倍后的应叫 1S —（×）— ？ -->

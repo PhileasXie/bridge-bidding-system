@@ -17,7 +17,7 @@
   
       <!-- 一、2阶阻击开叫的应叫 -->
       <div class="mb-8">
-        <h3 class="bridge-subtitle">一、2阶阻击开叫的应叫</h3>
+        <h3 class="bridge-subtitle" id="section-1">一、2阶阻击开叫的应叫</h3>
         
         <!-- 2D阻击叫的应叫 -->
         <h4 class="bridge-subtitle">2♦️—? （2♦️=6—10点，6张以上♦️，阻击叫）应叫</h4>
@@ -111,7 +111,7 @@
   
       <!-- 二、2阶阻击叫的奥古斯特问叫 -->
       <div class="mb-8">
-        <h3 class="bridge-subtitle">二、2阶阻击叫的奥古斯特问叫</h3>
+        <h3 class="bridge-subtitle" id="section-2">二、2阶阻击叫的奥古斯特问叫</h3>
         <h4 class="bridge-subtitle">2♦️/2♥️/2♠️—2NT（2NT=13点以上，2张以上♦️/♥️/♠️，奥古斯特问叫）后开叫方的再叫</h4>
         <el-table :data="augustAskingRebid" style="width: 100%" border>
           <el-table-column prop="rebid" label="再叫" width="120">

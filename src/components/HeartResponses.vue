@@ -12,7 +12,7 @@
 
     <!-- 一、1H开叫的应叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title">一、1♥️开叫的应叫</h2>
+      <h2 class="bridge-title" id="section-1">一、1♥️开叫的应叫</h2>
     </div>
     
     <!-- 1H应叫主表格 -->
@@ -82,7 +82,7 @@
 
     <!-- 二、1H在一盖一（1S）应叫后 -->
     <div class="mb-8">
-      <h2 class="bridge-title">二、1♥️在一盖一（1♠️）应叫后</h2>
+      <h2 class="bridge-title" id="section-2">二、1♥️在一盖一（1♠️）应叫后</h2>
     </div>
 
     <!-- 1H—1S后开叫方的再叫（主表格） -->
@@ -219,7 +219,7 @@
 
     <!-- 三、双路重询斯台曼 -->
     <div class="mb-8">
-      <h2 class="bridge-title">三、双路重询斯台曼</h2>
+      <h2 class="bridge-title" id="section-3">三、双路重询斯台曼</h2>
     </div>
 
     <!-- 1H—1S—1NT后的应叫 -->
@@ -290,7 +290,7 @@
 
     <!-- 四、1H在1NT应叫后 -->
     <div class="mb-8">
-      <h2 class="bridge-title">四、1♥️在1NT应叫后</h2>
+      <h2 class="bridge-title" id="section-4">四、1♥️在1NT应叫后</h2>
     </div>
 
     <!-- 1H—1NT后开叫方的再叫 -->
@@ -405,7 +405,7 @@
 
     <!-- 五、1H在二盖一应叫后 -->
     <div class="mb-8">
-      <h2 class="bridge-title">五、1♥️在二盖一应叫后</h2>
+      <h2 class="bridge-title" id="section-5">五、1♥️在二盖一应叫后</h2>
     </div>
 
     <!-- 1H—2C后开叫方的再叫 -->
@@ -783,7 +783,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">六、1♥️开叫后支持♥️的后续</h2>
+      <h2 class="bridge-title" id="section-6">六、1♥️开叫后支持♥️的后续</h2>
     </div>
 
     <!-- 1H—2H后开叫方的再叫数据 -->
@@ -1030,7 +1030,7 @@
 
 
     <div class="mb-8">
-      <h2 class="bridge-title">七、应叫人跳叫新花</h2>
+      <h2 class="bridge-title" id="section-7">七、应叫人跳叫新花</h2>
     </div>
 
     <!-- 1H—2S后开叫方的再叫数据 -->
@@ -1078,7 +1078,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">八、开叫人逆叫</h2>
+      <h2 class="bridge-title" id="section-8">八、开叫人逆叫</h2>
     </div>
 
     <!-- 1H—1NT—2S后应叫方的再叫数据 -->
@@ -1126,7 +1126,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">九、开叫人跳叫</h2>
+      <h2 class="bridge-title" id="section-9">九、开叫人跳叫</h2>
     </div>
 
     <!-- 1H—1S—2NT 应叫方的再叫 -->
@@ -1306,7 +1306,7 @@
     </div>
 
     <div class="mb-8">
-      <h2 class="bridge-title">十、1H被敌方干扰叫后的应叫</h2>
+      <h2 class="bridge-title" id="section-10">十、1H被敌方干扰叫后的应叫</h2>
     </div>
 
     <!-- 1、1H被敌方加倍后的应叫 -->
