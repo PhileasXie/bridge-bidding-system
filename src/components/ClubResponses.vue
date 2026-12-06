@@ -3,7 +3,7 @@
     <h2 class="bridge-title">第一章 1♣️开叫及以后的应叫</h2>
     <!-- 一、1C开叫的应叫 -->
     <div class="mb-8">
-      <h2 class="bridge-title" id="section-1">一、1C开叫的应叫</h2>
+      <h2 class="bridge-title" id="section-1">一、1♣️开叫的应叫</h2>
     </div>
     <!-- 1C应叫主表格 -->
     <div class="mb-8">

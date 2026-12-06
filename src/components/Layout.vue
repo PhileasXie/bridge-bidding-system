@@ -21,7 +21,7 @@
               <span>应叫体系</span>
             </template>
             <el-menu-item index="2-1" @click="$router.push('/club-responses')">1♣️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-2" @click="$router.push('/diamond-responses')">1♦开叫后的应叫</el-menu-item>
+            <el-menu-item index="2-2" @click="$router.push('/diamond-responses')">1♦️开叫后的应叫</el-menu-item>
             <el-menu-item index="2-3" @click="$router.push('/heart-responses')">1♥️开叫后的应叫</el-menu-item>
             <el-menu-item index="2-4" @click="$router.push('/spade-responses')">1♠️开叫后的应叫</el-menu-item>
             <el-menu-item index="2-5" @click="$router.push('/notrump-responses')">1NT开叫后的应叫</el-menu-item>
