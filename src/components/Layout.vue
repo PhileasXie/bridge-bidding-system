@@ -3,44 +3,48 @@
     <!-- 顶部导航栏 -->
     <el-header class="bg-bridge-blue text-white shadow-md">
       <div class="container mx-auto flex items-center justify-between h-full">
-        <h1 class="text-2xl font-bold cursor-pointer" @click="$router.push('/')">新睿桥牌二盖一体系</h1>        
+        <h1 class="text-2xl font-bold cursor-pointer" @click="$router.push(currentSystem.homePath)">
+          {{ currentSystem.name }}叫牌体系
+        </h1>
+        <el-select
+          :model-value="currentSystem.id"
+          class="system-select"
+          @change="switchSystem"
+        >
+          <el-option
+            v-for="system in systems"
+            :key="system.id"
+            :label="system.name"
+            :value="system.id"
+          />
+        </el-select>
       </div>
     </el-header>
 
     <el-container>
       <!-- 侧边栏 -->
-      <el-aside width="280px" class="bg-white shadow-md">
-        <el-menu class="h-full border-r-0">
-          <el-menu-item index="1" @click="$router.push('/opening')">
-            <el-icon><Document /></el-icon>
-            <span>开叫体系</span>
-          </el-menu-item>
-          <el-sub-menu index="2">
-            <template #title>
-              <el-icon><ChatDotRound /></el-icon>
-              <span>应叫体系</span>
-            </template>
-            <el-menu-item index="2-1" @click="$router.push('/club-responses')">1♣️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-2" @click="$router.push('/diamond-responses')">1♦️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-3" @click="$router.push('/heart-responses')">1♥️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-4" @click="$router.push('/spade-responses')">1♠️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-5" @click="$router.push('/notrump-responses')">1NT开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-6" @click="$router.push('/two-club-responses')">2♣️开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-7" @click="$router.push('/two-notrump-responses')">2NT开叫后的应叫</el-menu-item>
-            <el-menu-item index="2-8" @click="$router.push('/preemptive-opening-bid')">阻击性开叫后的应叫</el-menu-item>
-          </el-sub-menu>
-          <el-menu-item index="2-2" @click="$router.push('/slam-bids')">
-            <el-icon><Reading /></el-icon>
-            <span>满贯叫牌</span>
-          </el-menu-item>          
-          <el-menu-item index="3-1" @click="$router.push('/defensive-bidding')">
-            <el-icon><Tickets /></el-icon>
-            <span>防守叫牌</span>
-          </el-menu-item>          
-          <el-menu-item index="6-1" @click="$router.push('/opening-lead-and-signals')">
-            <el-icon><Ticket /></el-icon>
-            <span>防守</span>
-          </el-menu-item>          
+      <el-aside width="220px" class="bg-white shadow-md">
+        <el-menu class="h-full border-r-0" :default-active="route.path">
+          <template v-for="item in currentSystem.menu" :key="item.title">
+            <el-sub-menu v-if="item.children" :index="item.title">
+              <template #title>
+                <el-icon><component :is="item.icon" /></el-icon>
+                <span>{{ item.title }}</span>
+              </template>
+              <el-menu-item
+                v-for="child in item.children"
+                :key="child.path"
+                :index="child.path"
+                @click="$router.push(child.path)"
+              >
+                {{ child.title }}
+              </el-menu-item>
+            </el-sub-menu>
+            <el-menu-item v-else :index="item.path" @click="$router.push(item.path!)">
+              <el-icon><component :is="item.icon" /></el-icon>
+              <span>{{ item.title }}</span>
+            </el-menu-item>
+          </template>
         </el-menu>
       </el-aside>
 
@@ -54,8 +58,38 @@
 </template>
 
 <script setup lang="ts">
-import { Document, ChatDotRound, Tickets } from '@element-plus/icons-vue'
+import { computed } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import { collectMenuPaths, systems } from '../config/systems'
 import TableOfContents from './TableOfContents.vue'
+
+const route = useRoute()
+const router = useRouter()
+
+const currentSystem = computed(
+  () => systems.find((s) => s.id === route.meta.systemId) ?? systems[0]
+)
+
+// 切换体系时尽量停留在同名页面（如 /sci21/heart-responses <-> /heart-responses），
+// 目标体系没有对应页面时回退到该体系首页
+const switchSystem = (id: string) => {
+  const target = systems.find((s) => s.id === id)
+  const current = currentSystem.value
+  if (!target || !current || target.id === current.id) return
+
+  const rest = current.basePath
+    ? route.path.startsWith(current.basePath)
+      ? route.path.slice(current.basePath.length)
+      : ''
+    : route.path
+
+  const candidate = rest && rest !== '/' ? target.basePath + rest : ''
+  const path =
+    candidate && collectMenuPaths(target).has(candidate)
+      ? candidate
+      : target.entryPath
+  router.push(path)
+}
 </script>
 
 <style scoped>
@@ -85,9 +119,13 @@ import TableOfContents from './TableOfContents.vue'
   color: #f6ad55;
 }
 
+.system-select {
+  width: 160px;
+}
+
 /* 主内容区域样式 */
 .main-content {
-  padding: 20px 300px 20px 20px;
+  padding: 20px 260px 20px 20px;
 }
 
 /* 移动端适配 */
@@ -98,6 +136,10 @@ import TableOfContents from './TableOfContents.vue'
 
   .el-header h1 {
     font-size: 1.2rem;
+  }
+
+  .system-select {
+    width: 120px;
   }
 
   :deep(.el-menu--horizontal) {
@@ -141,12 +183,12 @@ import TableOfContents from './TableOfContents.vue'
   .el-header {
     background-color: #1a1a1a !important;
   }
-  
+
   .el-aside {
     background-color: #2d2d2d !important;
     border-top-color: #444;
   }
-  
+
   .el-main {
     background-color: #121212 !important;
   }

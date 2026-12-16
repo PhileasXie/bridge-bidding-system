@@ -34,6 +34,22 @@
       </el-row>
     </div>
 
+    <el-divider content-position="center">叫牌体系</el-divider>
+
+    <div class="systems-section mb-10">
+      <el-row :gutter="20">
+        <el-col :xs="24" :sm="12" :md="8" v-for="system in systems" :key="system.id">
+          <el-card class="system-card mb-4" shadow="hover">
+            <div class="system-name font-bold mb-2">{{ system.name }}</div>
+            <div class="system-desc text-sm mb-4">{{ system.description }}</div>
+            <el-button type="primary" size="small" @click="$router.push(system.entryPath)">
+              进入体系
+            </el-button>
+          </el-card>
+        </el-col>
+      </el-row>
+    </div>
+
     <el-divider content-position="center">学习内容</el-divider>
     
     <div class="modules-section mb-10">
@@ -61,6 +77,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
+import { systems } from '../config/systems'
 
 const features = ref([
   {
@@ -165,6 +182,10 @@ const modules = ref([
 
 .module-content {
   padding: 1rem 0;
+}
+
+.system-card {
+  height: 100%;
 }
 
 @media (max-width: 768px) {
