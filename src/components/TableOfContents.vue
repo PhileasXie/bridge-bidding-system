@@ -177,8 +177,26 @@ onUnmounted(() => {
   text-overflow: ellipsis;
 }
 
-/* 移动端隐藏 */
-@media (max-width: 1024px) {
+/* 平板适配 (768px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .table-of-contents {
+    right: 10px;
+    width: 200px;
+    max-height: calc(100vh - 120px);
+  }
+
+  .toc-title {
+    font-size: 14px;
+  }
+
+  .toc-item {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
+
+/* 移动端隐藏 (≤768px) */
+@media (max-width: 768px) {
   .table-of-contents {
     display: none;
   }

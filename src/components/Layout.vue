@@ -90,7 +90,22 @@ import TableOfContents from './TableOfContents.vue'
   padding: 20px 300px 20px 20px;
 }
 
-/* 移动端适配 */
+/* 平板适配 (768px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .el-aside {
+    width: 200px !important; /* 缩小侧边栏宽度 */
+  }
+
+  .main-content {
+    padding: 20px 20px 20px 20px; /* 移除右侧padding给目录留空间 */
+  }
+
+  .el-header h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* 移动端适配 (≤768px) */
 @media (max-width: 768px) {
   .el-header {
     padding: 0 10px;
